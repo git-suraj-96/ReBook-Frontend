@@ -1,0 +1,140 @@
+.payment-main{
+    margin-top: 7rem;
+    background-color: white;
+    width: 100%;
+    padding-left: 20px;
+    padding-bottom: 100px;
+}
+
+.payment-container{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: start;
+    justify-content: space-between;
+    margin-top: 2rem;
+    gap: 20px;
+}
+
+.payment-box{
+    width: 33%;
+    flex: 1 1 400px;
+    box-shadow: 1px 1px 7px #c3c3c3f2;;
+    border: none;
+}
+
+.payment-first{
+    border-radius: 5px ;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.payment-first h3{
+    border-bottom: 1px solid gray;
+    padding-bottom: 10px;
+}
+
+.payment-first div{
+    border: 1px solid black;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+}
+
+.payment-first .payment-detail{
+    flex-direction: column;
+    align-items: first baseline;
+    gap: 5px;
+    width: 100%;
+    border: none;
+}
+
+
+.payment-bold{
+    font-weight: bolder;
+}
+
+.payment-first .payment-radio{
+    width: 5px;
+    height:5px ;
+    border-radius: 50%;
+    border: 1px solid gray;
+}
+
+.payment-second-box{
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.payment-second-box h3{
+    border-bottom: 1px solid gray;
+    padding-bottom: 15px;
+}
+
+.payment-box h3{
+    font-weight: bolder;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.payment-box button{
+    width: 100%;
+    margin-top: 1rem;
+    cursor: pointer;
+    background-color: #2d78e9;
+    height: 3rem;
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    outline: none;
+}
+
+.payment-none{
+    display: none;
+}
+
+.payment-third{
+    padding: 10px;
+}
+
+.payment-box h3{
+    padding-left: 10px;
+}
+
+.payment-third-box{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 10px;
+}
+
+.payment-container .hightlight-pay-option{
+    border: 2px solid #2d78e9;
+}
+
+.highlight-radio{
+    background-color: #2d78e9;
+}
+
+.payment-container .remove-highlight-option{
+    border: "";
+}
+
+.remove-hightlight-radio{
+    background-color: "";
+}
+
+.pay-method-block{
+    display: block;
+}
+
+.pay-method-none{
+    display: none;
+}

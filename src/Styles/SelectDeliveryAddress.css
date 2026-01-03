@@ -1,0 +1,59 @@
+.delivery-main{
+    background-color: white;
+    width: 100%;
+    margin-top: 7rem;
+    padding: 10px 0 100px 20px;
+    box-sizing: border-box;
+    height: 90vh;
+}
+
+.delivery-main  label{
+    font-size: 18px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bolder;
+}
+
+.delivery-main input{
+    width: 20rem;
+    cursor: pointer;
+    padding: 10px;
+    font-size: 15px;
+    color: black;
+    border: 1px solid gray;
+    height: 2rem;
+    border-radius: 5px;
+}
+
+.delivery-main select{
+    padding: 10px;
+    width: 20rem;
+    border: none;
+    cursor: pointer;
+    border: 1px solid gray;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    
+}
+
+.delivery-main input:focus{
+     outline: 2px solid #2d78e9;
+}
+
+.delivery-main select:focus{
+    outline: 2px solid #2d78e9;
+}
+
+.delivery-main button{
+    width: 18rem;
+    margin-left: 1rem;
+    margin-top: 1rem;
+    background-color: #2d78e9;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 10px 0;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}

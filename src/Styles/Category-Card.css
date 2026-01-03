@@ -1,0 +1,30 @@
+.category-card-item{
+    background-image: url('https://media.istockphoto.com/id/1289741384/photo/pile-of-books-with-pencil-on-top-in-library-use-for-learning-and-education-concept.jpg?s=612x612&w=0&k=20&c=ET3JM7HTyxQRj8puEX8wU-n7kJEHA0BwwJE6CRT-luw=');
+    height: 20rem;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    padding: 10px;
+    border-radius: 15px;
+    color: white;
+    background-color: white;
+    cursor: pointer;
+    flex-direction: column;
+    gap: 4px;
+    justify-content: end;
+}
+
+.category-card-item{
+    -webkit-tap-highlight-color: transparent;
+}
+
+.category-card-item p{
+    color: #4c4c4c;
+}
+
+.category-card-item span{
+    background-color: #ffffff5c;
+    width: max-content;
+    padding: 5px;
+    border-radius: 4px;
+}

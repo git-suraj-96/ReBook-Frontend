@@ -1,0 +1,78 @@
+.form-container{
+    width: 100%;
+    height: 100vh;
+    height: max-content;
+    padding-bottom: 20px;
+    background-color: #dadada;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 20px;
+    flex-direction: column;
+}
+.form-container h1{
+    color: #00a6fb;
+}
+.form-container h3{
+    color: #00a6fb;
+    text-align: center;
+    padding: 10px;
+    font-size: 20px;
+}
+
+.signup-form{
+    background-color: white;
+    padding: 20px;
+    box-shadow: 5px 5px 5px rgb(151, 151, 151);
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.signup-form div{
+    margin-top: 10px;
+}
+
+.signup-form label{
+    font-size: 16px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.signup-form div input{
+    width: 250px;
+    height: 25px;
+    border-radius: 4px;
+    cursor: pointer;
+    outline: none;
+    padding: 20px;
+
+}
+
+.signup-btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+.signup-btn button{
+    width: 80%;
+    height: 3rem;
+    font-size: 16px;
+    background-color: #00a6fb   ;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+
+}
+
+.render-l-s{
+    margin-top: 10px;
+    text-align: center;
+}
+
+.render-l-s span{
+    color: #0089ff;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}

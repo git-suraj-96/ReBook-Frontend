@@ -1,0 +1,90 @@
+.cart-main {
+  margin-top: 7rem;
+  width: 99vw;
+  padding-bottom: 100px;
+  height: max-content;
+  display: grid;
+  grid-template-columns: 65% 33.5%;
+  gap: 10px;
+  padding: 10px 0;
+  cursor: pointer;
+  padding-left: 20px;
+}
+
+.cart-left {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 10px;
+  border-radius: 5px;
+  background-color: white;
+  padding: 10px;
+}
+
+.cart-heading {
+  background-color: white;
+  padding: 10px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  border-top-right-radius: 5px;
+  border-top-left-radius: 5px;
+}
+
+.cart-right {
+  width: 100%;
+  padding-bottom: 100px;
+  background-color: white;
+  box-shadow: 2.5px 4px 5px rgb(151, 151, 151);
+  border-radius: 5px;
+  padding-left: 15px;
+  padding-top: 10px;
+  margin-bottom: 2rem;
+  display: flex;
+  gap: 12px;
+  flex-direction: column;
+  max-height: max-content;
+  position: sticky;
+  top: 7rem;
+}
+
+.cart-right div {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 20px 0 10px;
+}
+
+.cart-chekout-para {
+  color: green;
+}
+
+.cart-font {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.cart-right-button a {
+  width: 80%;
+  padding: 10px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  background-color: #2d78e9;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.cart-right-button a button{
+  font-weight: bolder;
+  cursor: pointer;
+  background-color: transparent;
+  border: none;
+  font-size: 16px;
+  color: white;
+}
+
+@media (max-width: 800px) {
+  .cart-main {
+    grid-template-columns: 100%;
+    padding: 0;
+  }
+
+}

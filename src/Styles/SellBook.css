@@ -1,0 +1,100 @@
+.sellbook-main {
+  background-color: rgb(207, 207, 207);
+  width: 100vw;
+  height: max-content;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 10px;
+  padding: 20px 0;
+  margin-top: 7rem;
+}
+
+.container {
+  background-color: white;
+  border-radius: 5px;
+  padding: 10px;
+  padding-right: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.container h2{
+  color: #2d78e9;
+}
+
+.container-1 {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+
+.container-1 input {
+  width: 99%;
+  border: 1px solid gray;
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 5px;
+  outline: none;
+}
+
+.container-1 textarea {
+  width: 99%;
+  padding: 10px;
+  outline: none;
+  border-radius: 5px;
+}
+
+.container-1 select {
+  width: 99%;
+  outline: none;
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.container-2 div div {
+  width: 99%;
+  box-shadow: 5px 5px 5px hsl(151, 151, 151);
+  border: 1px solid gray;
+  border-radius: 5px;
+}
+
+.container-2 input {
+  width: 100%;
+  cursor: pointer;
+  padding: 20px;
+  opacity: 0;
+  border: 1px solid red;
+}
+
+.container-2 div div{
+    position: relative;
+}
+.container-2 div div img{
+    position: absolute;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    left: 50%;
+}
+
+.container-3 input{
+    width: 99%;
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 5px;
+    outline: none;
+    border: 1px solid gray;
+}
+.submit-btn{
+    text-align: center;
+}
+.container-3 div button{
+    width: 50%;
+    padding: 10px;
+    color: white;
+    border: none;
+    outline: none;
+    background-color: #2e7bfff5;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 18px;
+}

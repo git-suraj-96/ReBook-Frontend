@@ -1,0 +1,79 @@
+.cart-c-element{
+    width: 100%;
+    max-height: 300px;
+    padding: 10px;
+    box-shadow: 5px 4px 14px #c1c1c1;;
+    background-color: white;
+    border-top: 1px solid rgb(171, 171, 171);
+    display: flex;
+}
+
+.cart-c-element-left{
+    height: 100%;
+    width: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cart-c-element-right{
+    width: 100%;
+    height: 100%;
+    padding-left: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.cart-c-element-left img{
+    height: 100%;
+    max-width: 100%;
+}
+
+.cart-c-flex{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.cart-c-flex p span{
+    color: rgb(5, 109, 31);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.cart-right-price{
+    display: flex;
+    gap: 10px;
+}
+
+.cart-item-btns{
+    height: 100%;
+    display: flex;
+    align-items: end;
+    justify-content: start;
+    gap: 15px;
+    cursor: pointer;
+}
+
+.cart-item-btns p{
+    font-size: 18px;
+    color: #2d78e9;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 500px;
+}
+
+.cart-item-btns p:hover{
+    color: #0062f5;
+}
+
+.cart-item-qty{
+    font-weight: bold;
+}
+
+@media (max-width:800px) {
+    .cart-item-btns p{
+        font-size: 17px;
+    }
+}

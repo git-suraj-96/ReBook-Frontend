@@ -1,0 +1,23 @@
+.allbooks-heading{
+    background-color: white;
+    padding: 10px;
+    text-align: center;
+    padding-bottom: 2rem;
+}
+
+.allbooks-main{
+    background-color: #ffffff;
+    border: 1px solid rgb(185, 185, 185);
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 10px;
+    width: 100%;
+    padding: 10px;
+    padding-bottom: 100px;
+}
+
+@media (max-width:600px) {
+    .allbooks-main{
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    }
+}

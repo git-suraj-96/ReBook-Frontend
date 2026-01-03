@@ -1,0 +1,71 @@
+.admin-card {
+  width: 100%;
+  padding: 10px;
+  border-bottom: 1px solid rgb(151, 151, 151);
+  cursor: pointer;
+  display: flex;
+  gap: 10px;
+}
+
+.admin-card div img {
+  max-width: 200px;
+  height: 100%;
+  border-radius: 5px;
+}
+
+.admin-card-second {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.admin-card .long-desc{
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.admin-card-second p {
+  font-size: 16px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  width: 100%;
+}
+
+ .admin-card .admin-card-bottom{
+    display: flex;
+    gap: 10px;
+    align-items: start;
+    justify-content: start;
+}
+
+.admin-card-bottom p{
+    display: inline;
+    text-decoration: underline;
+    color: rgb(92, 92, 92);
+}
+.admin-card-bottom p:hover{
+    color: black;
+}
+
+.admin-card .pending{
+    text-decoration: none;
+    background-color: rgb(19 239 19 / 37%);
+    text-align: center;
+    color: red;
+    border-radius: 10px;
+}
+.admin-card .pending:hover{
+  color: red;
+}
+
+
+@media (max-width: 600px) {
+  .admin-card div img {
+    max-width: 100px;
+  }
+
+  .admin-card-second{
+    width: 67%;
+  }
+}

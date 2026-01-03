@@ -1,0 +1,83 @@
+.sidebar-main{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 80%;
+    height: 100vh;
+    background-color: white;
+    z-index: 1000;
+    transition: 1s ease-in-out;
+    left: -100%;
+}
+
+.sidebar-close-btn{
+    text-align: end;
+    padding: 10px;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 20px;
+}
+
+.sidebar-close-btn img{
+    height: 30px;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.sidebar-links{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-left: 10px;
+    margin-top: 3rem;
+}
+
+.sidebar-links a{
+    text-decoration: none;
+    color: #2d78e9;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 20px;
+    background-color: white;
+    padding: 10px;
+    margin-right: 5px;
+    border-bottom: 1px solid rgb(151, 151, 151);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.sidebar-links div{
+    background-color: white;
+    margin-right: 5px;
+    border-radius: 5px;
+    padding-left: 2px;
+    padding: 2px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sidebar-links div input{
+    width: 80%;
+    height: 3rem;
+    border-radius: 5px;
+    border: none;
+    border: 1px solid gray;
+    cursor: pointer;
+    padding-left: 10px;
+    outline: none;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.sidebar-links div button{
+    background-color: #2d78e9;
+    font-size: 20px;
+    color: white;
+    padding: 2px 2px;
+    border: none;
+    height: 3rem;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}

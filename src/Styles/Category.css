@@ -1,0 +1,36 @@
+.category-main{
+    margin-top: 11rem;
+    padding: 10px;
+    background-color: #f1f1f178;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+.category-card a{
+    text-decoration: none;
+    color: white;
+}
+
+.category-heading{
+    margin-left: 2rem;
+}
+
+.category-card{
+    width: 100%;
+    padding-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 10px;
+    height: max-content;
+}
+
+.category-heading div p{
+    margin-top: 1rem;
+    color: #4c4c4c;
+}
+
+@media (max-width:600px) {
+    .category-card{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+    }
+}

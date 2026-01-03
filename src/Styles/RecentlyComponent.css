@@ -1,0 +1,53 @@
+.recently-component-card {
+  background-color: white;
+  height: max-content;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  min-height: 376px;
+}
+.recently-component-card img {
+  width: 100%;
+  height: 80%;
+  border-top-right-radius: 10px;
+  border-top-left-radius: 10px;
+}
+
+.recently-card-name {
+  padding-left: 10px;
+  font-size: 15px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-weight: bold;
+}
+.recently-card-level {
+  padding-left: 10px;
+  color: black;
+  font-size: 13px;
+}
+
+.recently-card-price {
+  color: rgb(10, 95, 174);
+  padding-left: 10px;
+  font-weight: bolder;
+}
+
+.r-c-price {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+}
+
+.r-c-original {
+  color: rgb(132, 132, 132);
+  text-decoration: line-through;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .recently-component-card {
+    min-height: 315px;
+  }
+}
